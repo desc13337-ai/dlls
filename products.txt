@@ -1,0 +1,2 @@
+fatality cs2/false/0.01
+neverlose cs2/true/0.02
